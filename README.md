@@ -1,4 +1,4 @@
-# 🍅 PomoLife 2.0
+# 🍅 PomoLife
 
 > A modern Full Stack Pomodoro application built to help users stay focused, manage tasks and track productivity.
 
@@ -15,7 +15,7 @@
 
 ## 📖 About
 
-PomoLife 2.0 is a complete Full Stack application inspired by the Pomodoro Technique.
+PomoLife is a complete Full Stack application inspired by the Pomodoro Technique.
 
 This project is being developed as a long-term learning journey to improve my knowledge in software architecture, backend development, frontend engineering and cloud deployment.
 
