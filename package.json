@@ -1,0 +1,28 @@
+{
+  "name": "pomolife",
+  "version": "0.1.0",
+  "description": "PomoLife is a complete Full Stack application inspired by the Pomodoro Technique.",
+  "keywords": [
+    "pomodoro",
+    "productivity",
+    "focus",
+    "time-management",
+    "task-manager",
+    "nextjs",
+    "fastify",
+    "typescript",
+    "prisma",
+    "postgresql"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT",
+  "author": "Igor Figueiredo",
+  "type": "module",
+  "main": "This project is being developed as a long-term learning journey to improve my knowledge in software architecture, backend development, frontend engineering and cloud deployment.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
