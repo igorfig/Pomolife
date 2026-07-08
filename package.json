@@ -1,7 +1,7 @@
 {
   "name": "pomolife",
   "version": "0.1.0",
-  "description": "PomoLife is a complete Full Stack application inspired by the Pomodoro Technique.",
+  "description": "PomoLife is a complete Full Stack application inspired by the Pomodoro Technique. This project is being developed as a long-term learning journey to improve my knowledge in software architecture, backend development, frontend engineering and cloud deployment.",
   "keywords": [
     "pomodoro",
     "productivity",
@@ -16,13 +16,23 @@
   ],
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+ssh://git@github.com/igorfig/Pomolife.git"
   },
   "license": "MIT",
   "author": "Igor Figueiredo",
   "type": "module",
-  "main": "This project is being developed as a long-term learning journey to improve my knowledge in software architecture, backend development, frontend engineering and cloud deployment.",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "format": "turbo format"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
   }
 }
